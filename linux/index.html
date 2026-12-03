@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
+<!-- saved from url=(0021)http://47.109.16.158/ -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f172a">
 <meta name="description" content="90APT 免费 DNS 服务说明：安波福车机工程模式 DNS 使用方法与自检教程，谨防收费骗子。">
@@ -197,6 +197,50 @@
   .result .ico{flex:none;margin-top:2px;color:var(--ok)}
   .result b{color:var(--ok)}
 
+  /* ---------- Video ---------- */
+  .video{
+    position:relative;
+    margin-top:6px;
+    border-radius:14px;
+    overflow:hidden;
+    border:1px solid var(--line);
+    background:#0a1120;
+    aspect-ratio:16/9;
+  }
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .video-cover{
+    position:absolute;inset:0;width:100%;height:100%;
+    display:grid;place-items:center;padding:0;border:0;cursor:pointer;
+    font:inherit;color:#fff;text-align:center;overflow:hidden;
+    background:linear-gradient(135deg,#0b1a33 0%,#16305e 52%,#2563eb 100%);
+  }
+  .video-cover::after{
+    content:"";position:absolute;inset:auto -40px -90px auto;
+    width:240px;height:240px;border-radius:50%;
+    background:radial-gradient(circle at 32% 32%,rgba(255,255,255,.26),transparent 62%);
+    pointer-events:none;
+  }
+  .vc-inner{position:relative;display:flex;flex-direction:column;align-items:center;gap:9px;padding:16px}
+  .vc-play{
+    display:grid;place-items:center;width:58px;height:58px;border-radius:50%;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.42);
+    backdrop-filter:blur(4px);
+    box-shadow:0 12px 30px -12px rgba(0,0,0,.7);
+    transition:transform .18s ease,background .18s ease;
+  }
+  .video-cover:hover .vc-play{transform:scale(1.06);background:rgba(255,255,255,.26)}
+  .vc-play svg{margin-left:3px}
+  .vc-t{font-size:clamp(14px,3.4vw,17px);font-weight:750;letter-spacing:.01em;line-height:1.5;max-width:30ch}
+  .vc-h{font-size:12.5px;color:rgba(255,255,255,.78)}
+  .vc-bv{
+    position:absolute;left:10px;top:10px;
+    font-size:11.5px;font-weight:700;letter-spacing:.06em;
+    padding:3px 8px;border-radius:7px;
+    background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.22);
+    color:rgba(255,255,255,.86);
+  }
+  .video-alt{margin:10px 0 0;font-size:13px;color:var(--ink-3);text-align:center}
+
   /* ---------- Footer ---------- */
   footer{margin-top:26px;text-align:center;color:var(--ink-3);font-size:12.5px;line-height:1.9}
   footer .sep{opacity:.5;margin:0 8px}
@@ -235,7 +279,7 @@
   <header class="hero">
     <span class="badge"><span class="dot"></span>免费 DNS · 车机工程模式</span>
     <h1>防骗警告 &amp; 使用说明</h1>
-    <p>本 DNS 为免费服务，由 <a href="http://gwm.90apt.com" style="color:#fff;border-bottom-color:rgba(255,255,255,.5)">90APT.com</a> 提供搭建与教程，点击可查看详细教程。</p>
+    <p>本 DNS 为免费服务，由 <a href="http://gwm.90apt.com/" style="color:#fff;border-bottom-color:rgba(255,255,255,.5)">90APT.com</a> 提供搭建与教程，点击可查看详细教程。</p>
   </header>
 
   <section class="card warn">
@@ -247,7 +291,30 @@
     <p><span class="ink-strong">90APT 从未授权「哈弗益达」</span>使用本站的 DNS、技术原理和方法，任何以本服务名义的<span class="hl">收费行为均为骗子，谨防上当</span>。</p>
   </section>
 
- <section class="card">
+  <section class="card">
+    <div class="sec-head">
+      <span class="sec-num">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10-6.5a1 1 0 0 0 0-1.7l-10-6.5A1 1 0 0 0 8 5.5Z"></path></svg>
+      </span>
+      <h2>视频教程 · 两部手机安装调试模式</h2>
+    </div>
+    <p class="sec-sub">强烈建议先完整看一遍视频再动手，配合下面 0 → 5 步操作。</p>
+    <div class="video" id="videoBox">
+      <button class="video-cover" id="videoPlay" type="button" aria-label="播放视频教程：安波福两部手机轻松安装软件调试模式">
+        <span class="vc-bv">BV1vJkCzqE9s</span>
+        <span class="vc-inner">
+          <span class="vc-play">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10-6.5a1 1 0 0 0 0-1.7l-10-6.5A1 1 0 0 0 8 5.5Z"></path></svg>
+          </span>
+          <span class="vc-t">安波福两部手机<br>轻松安装软件调试模式</span>
+          <span class="vc-h">点击播放 · 哔哩哔哩视频教程</span>
+        </span>
+      </button>
+    </div>
+    <p class="video-alt">播放不了？<a href="https://www.bilibili.com/video/BV1vJkCzqE9s/" target="_blank" rel="noopener">在哔哩哔哩网页 / App 中打开</a></p>
+  </section>
+
+  <section class="card">
     <div class="sec-head">
       <span class="sec-num">1</span>
       <h2>DNS 使用方法 仅安波福</h2>
@@ -259,7 +326,7 @@
       <li><span class="k">准备第二部手机</span>，第二部需要连接上面的 Wi-Fi 并且能够同时共享热点。</li>
       <li><span class="k">第二部手机的 Wi-Fi 修改 DNS 域名</span>为免费 DNS 的 IP。</li>
       <li><span class="k">车辆连接第二部手机的热点</span>，点击「智能手册」，即可安装工装工程模式使用 ADB，如果没有出来安装提示，重启一遍车机再点击「智能手册」</li>
-      <li><span class="k">关键仅两点，1、手机必须为IPV4网络 2、重启车机可以刷新车机缓存</li>
+      <li><span class="k">关键仅两点，1、手机必须为IPV4网络 2、重启车机可以刷新车机缓存</span></li>
     </ol>
   </section>
 
@@ -274,7 +341,7 @@
       <pre><span class="cmd">nslookup</span> dzsms.gwm.com.cn <span class="arg">DNS地址</span></pre>
     </div>
     <div class="result">
-      <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
       <div>若 <b>dzsms.gwm.com.cn</b> 返回本服务器地址，则为正常；<span class="ink-strong">超时代表已失效（挂了）</span>。</div>
     </div>
   </section>
@@ -286,12 +353,30 @@
 
 </div>
 
-<a class="fab" href="https://qm.qq.com/cgi-bin/qm/qr?k=&jump_from=webapi&search=468902455" target="_blank" rel="noopener" aria-label="加入 QQ 群 468902455">
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3.1 0 5.6 2.4 5.6 5.4 0 .7-.1 1.4-.3 2 .9 1 1.6 2.3 1.9 3.6.2.9-.1 1.6-.8 1.9-.4.2-1 .2-1.6 0-.5 1.1-1.4 2-2.5 2.5.3.3.5.7.5 1.1 0 .9-.8 1.5-2.8 1.5s-2.8-.6-2.8-1.5c0-.4.2-.8.5-1.1-1.1-.5-2-1.4-2.5-2.5-.6.2-1.2.2-1.6 0-.7-.3-1-1-.8-1.9.3-1.3 1-2.6 1.9-3.6-.2-.6-.3-1.3-.3-2C6.4 4.4 8.9 2 12 2Z"/></svg>
+<a class="fab" href="https://qm.qq.com/cgi-bin/qm/qr?k=&amp;jump_from=webapi&amp;search=468902455" target="_blank" rel="noopener" aria-label="加入 QQ 群 468902455">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3.1 0 5.6 2.4 5.6 5.4 0 .7-.1 1.4-.3 2 .9 1 1.6 2.3 1.9 3.6.2.9-.1 1.6-.8 1.9-.4.2-1 .2-1.6 0-.5 1.1-1.4 2-2.5 2.5.3.3.5.7.5 1.1 0 .9-.8 1.5-2.8 1.5s-2.8-.6-2.8-1.5c0-.4.2-.8.5-1.1-1.1-.5-2-1.4-2.5-2.5-.6.2-1.2.2-1.6 0-.7-.3-1-1-.8-1.9.3-1.3 1-2.6 1.9-3.6-.2-.6-.3-1.3-.3-2C6.4 4.4 8.9 2 12 2Z"></path></svg>
   QQ群 <span class="n">468902455</span>
 </a>
 
 <script>
+  /* ---- 视频教程：点击后再加载 B 站播放器（避免首屏拖慢 / 移动端被拦） ---- */
+  (function(){
+    var box = document.getElementById('videoBox');
+    var btn = document.getElementById('videoPlay');
+    if(!box || !btn) return;
+    btn.addEventListener('click', function(){
+      var f = document.createElement('iframe');
+      f.src = 'https://player.bilibili.com/player.html?bvid=BV1vJkCzqE9s&page=1&high_quality=1&danmaku=1&autoplay=1';
+      f.setAttribute('allowfullscreen', 'true');
+      f.setAttribute('scrolling', 'no');
+      f.setAttribute('frameborder', '0');
+      f.setAttribute('referrerpolicy', 'no-referrer');
+      f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
+      box.innerHTML = '';
+      box.appendChild(f);
+    }, { once:true });
+  })();
+
   document.querySelectorAll('.copy').forEach(function(btn){
     btn.addEventListener('click', function(){
       var text = btn.getAttribute('data-copy') || '';
@@ -309,5 +394,6 @@
     document.body.removeChild(ta);
   }
 </script>
-</body>
-</html>
+
+
+</body></html>
