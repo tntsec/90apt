@@ -60,10 +60,30 @@
             <div><span>输出</span><strong id="outInfo">1920 × 1080</strong></div>
           </div>
 
-          <label class="check">
-            <input id="jpegToggle" type="checkbox" />
-            导出 JPEG（体积更小）
-          </label>
+          <h2>输出格式</h2>
+          <div id="formatSeg" class="seg" role="group" aria-label="输出格式">
+            <button type="button" data-format="jpeg">JPEG</button>
+            <button type="button" data-format="png">PNG</button>
+            <button type="button" data-format="webp">WebP</button>
+          </div>
+
+          <div id="qualityBox" class="quality">
+            <div class="quality-head">
+              <span>压缩质量</span>
+              <strong id="qualityVal">92%</strong>
+            </div>
+            <input id="qualityRange" type="range" min="10" max="100" step="1" value="92" />
+            <div id="qualityTip" class="quality-tip">数值越低体积越小，画质越差</div>
+          </div>
+
+          <div class="size-box">
+            <div class="size-head">
+              <span>预计体积</span>
+              <strong id="sizeInfo">—</strong>
+            </div>
+            <div class="size-bar"><i id="sizeBar"></i></div>
+            <div id="sizeHint" class="size-hint">上传图片后实时估算</div>
+          </div>
         </aside>
       </main>
     </div>
