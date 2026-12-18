@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gwm.90apt.com/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gwm.90apt.com/dh.jpg</image:loc>
+      <image:title>90APT车机网 - 哈弗H6、大狗、坦克300车机无线ADB与高德地图升级教程</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gwm.90apt.com/bz.jpg</image:loc>
+      <image:title>90APT 壁纸在线裁剪工具</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gwm.90apt.com/fun.jpg</image:loc>
+      <image:title>90APT 高德 FuncConfig 在线修改工具</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gwm.90apt.com/gjgjx.jpg</image:loc>
+      <image:title>90APT 搞机工具箱在线</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gwm.90apt.com/webadb.jpg</image:loc>
+      <image:title>90APT 在线 ADB 调试</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gwm.90apt.com/bzedit/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gwm.90apt.com/funcconfigdat/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gwm.90apt.com/gjgjxweb/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gwm.90apt.com/webadb/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

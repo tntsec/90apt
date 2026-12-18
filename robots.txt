@@ -1,0 +1,20 @@
+# robots.txt for 90APT (https://gwm.90apt.com/)
+# Whole site is open to all crawlers, including Baiduspider / Baiduspider-render.
+# Sitemap index location is declared at the bottom.
+
+User-agent: *
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Baiduspider-render
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://gwm.90apt.com/sitemap.xml
